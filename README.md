@@ -2,11 +2,11 @@
 
 无人机飞行日志查看与分析工具，支持 ArduPilot、极智 A3、PX4 日志，在软件内使用统一账号和用户社区。
 
-## Windows 会员内测版 · 1.6.1
+## Windows 会员内测版 · 1.7.0
 
-[直接下载 Windows 64 位安装包](https://github.com/hozy926/UAV-log-viewer/releases/download/v1.6.1/UAV-Log-Viewer-1.6.1-Setup.exe)
+[直接下载 Windows 64 位安装包](https://github.com/hozy926/UAV-log-viewer/releases/download/v1.7.0/UAV-Log-Viewer-1.7.0-Setup.exe)
 
-[发布说明与校验文件](https://github.com/hozy926/UAV-log-viewer/releases/tag/v1.6.1)
+[发布说明与校验文件](https://github.com/hozy926/UAV-log-viewer/releases/tag/v1.7.0)
 
 请先退出旧版软件，再安装或启动新版。原有账号继续使用；新注册账号赠送 1 次完整会员分析体验。软件已配置现有云端入口。
 
